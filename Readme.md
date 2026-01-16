@@ -170,8 +170,6 @@ outputs/final_short.mp4
 ---
 
 ## 👤 Author
-
-**Raghvendra Singh**
 **Pulkit Vashishth**
 
 ---
